@@ -1,0 +1,7 @@
+a = int(input("Birinchi son: "))
+b = int(input("Ikkinchi son: "))
+print("Yig'indi:", a + b)
+print("Ayirma:", a - b)
+print("Ko'paytma:", a * b)
+print("Bo'linma:", a / b)
+print("Qoldiq:", a % b)
